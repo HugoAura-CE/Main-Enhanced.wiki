@@ -2,13 +2,7 @@
 
 # 一键安装
 
-最后编辑 | 2026.8.14
-
-预估时间 | 3 ~ 5 分钟
-
-阅读难度 | 入门
-
-![](images/01_Banner_WithBg.png)
+![](https://github.com/user-attachments/assets/ff236864-979a-4180-b304-f0b93fe53a0e)
 
 ## 选择网络环境
 
@@ -131,9 +125,9 @@
 
 ![](images/07_InstallerDone_WithBg.png)
 
-此时, 请手动双击桌面上的管家图标, 以
+此时, 请手动双击桌面上的管家图标, 以管理员模式运行
 ![alt](http://171.80.3.149:8090/upload/InstallerSteps_WithBg_compressed.png?width=800)
-ura 设置入口:
+
 
 ![](images/08_SSADone_WithBg.png)
 
@@ -168,9 +162,12 @@ ura 设置入口:
 ![](images/10_CLIInteractiveUsage_WithBg.png)
 
 1. 选择您希望安装的版本号 (一般推荐使用 CI 版, 与一般软件不同, HugoAura-Main 的稳定版 (发行版)
-![alt](http://171.80.3.149:8090/upload/CLIInteractive_WithBg.png?width=800)
-   (如果班级内没有键盘, 请使用软键盘,
-![alt](http://171.80.3.149:8090/upload/CLIInteractiveUsage_WithBg.png?width=800)
+![](http://171.80.3.149:8090/upload/CLIInteractive_WithBg.png?width=800)
+
+(如果班级内没有键盘, 请使用软键盘,
+
+![](http://171.80.3.149:8090/upload/CLIInteractiveUsage_WithBg.png?width=800)
+
 回车提交后, HugoAura 将自动完成文件下载、ASAR 修补等操作。
 
 当您看到下图输出时, 安装即为完成。
@@ -258,7 +255,9 @@ C:\Users\seewo\Downloads
 
 ##### 使用图形界面进行离线安装 Windows 10+
 
-双击启动 HugoAura Install 安装器的 EXE。如果您遇到了 SmartScreen 警告弹窗, 请参见 [**解决 SmartScreen 警告**](https://docs.aurax.cc/userGuide/installation/autoInstall#with-network-using-installer-smart-screen)。如果您遇到了 UAC 提示框, 请点击 "是"。
+双击启动 HugoAura Install 安装器的 EXE。如果您遇到了 SmartScreen 警告弹窗, 请参见 [**解决 SmartScreen 警告**]
+
+(https://docs.aurax.cc/userGuide/installation/autoInstall#with-network-using-installer-smart-screen)。如果您遇到了 UAC 提示框, 请点击 "是"。
 
 接下来, 如下图所示:
 
