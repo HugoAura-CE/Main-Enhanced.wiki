@@ -74,7 +74,7 @@
 
 | **下载渠道** | **下载链接** | **最新版本** |
 | --- | --- | --- |
-| GitHub | [**链接**](https://github.com/HugoAura/HugoAura-Install/releases) | `始终最新` |
+| GitHub | [**链接**](https://github.com/blingbling-bow/HugoAura-Install/releases) | `始终最新` |
 | 123 云盘 | [**链接 (提取码: aura)**](https://www.123865.com/s/0KJ9jv-7V4Md?pwd=aura#) | `v0.0.3-beta-III` |
 | 蓝奏云 | [**链接 (提取码: cmba)**](https://stdout.lanzout.com/b002vi0ikb) | `v0.0.3-beta-III` |
 
@@ -134,7 +134,7 @@
 **完成! 🎉**
 
 祝贺您完成了 `HugoAura`安装流程。  
-![alt](http://171.80.3.149:8090/upload/InstallerDone_WithBg.png?width=800)
+
 如果您在前面的任一步骤中遇到了问题, 请参阅 [**FAQ**](https://docs.aurax.cc/userGuide/installation/autoInstall#faq)。
 
 #### 通过交互式 CLI 安装 Windows 7+
@@ -172,7 +172,7 @@
 
 当您看到下图输出时, 安装即为完成。
 
-![](https://docs.aurax.cc/static/img/userGuide/installation/autoInstallation/CLIInteractiveDone_WithBg.png)
+![](https://camo.githubusercontent.com/43b1ffb9271d59789533a2685ca9ee55266e957728bd6f4d0f7dcf06ab4896de/687474703a2f2f3137312e38302e332e3134393a383039302f75706c6f61642f496e7374616c6c6572446f6e655f5769746842672e706e673f77696474683d383030)
 
 此时, 请手动双击桌面上的管家图标, 以打开希沃管家前端窗口。
 
@@ -192,8 +192,6 @@
 ## 离线安装
 
 本段教程适用于校园网完全屏蔽了
-
-![](http://171.80.3.149:8090/upload/SSADone_WithBg-bAzd.png?width=800)
 
 部安装流程。推荐设备存储空间大小 > 256MB。
 
